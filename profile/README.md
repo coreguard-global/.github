@@ -15,6 +15,7 @@ infrastructure for AI agents, wallets, payments and decentralized applications.
 [![Product](https://img.shields.io/badge/Product-Agent%20Execution%20Security-FF8A00?style=for-the-badge&labelColor=0B0F14)](https://github.com/coreguard-global/CoreGuard/blob/main/docs/PRODUCT.md)
 [![Investor readiness](https://img.shields.io/badge/Investor-readiness%20pack-FF8A00?style=for-the-badge&labelColor=0B0F14)](https://github.com/coreguard-global/CoreGuard/blob/main/COREGUARD-INVESTMENT-READINESS.md)
 [![Evidence](https://img.shields.io/badge/Evidence-mainnet%20records-FF8A00?style=for-the-badge&labelColor=0B0F14)](https://github.com/coreguard-global/CoreGuard/blob/main/docs/EVIDENCE.md)
+[![EgyptInnovate](https://img.shields.io/badge/EgyptInnovate-Approved%20%26%20Published%20Entity-FF8A00?style=for-the-badge&labelColor=0B0F14)](https://egyptinnovate.com/en/entities/profile/coreguard)
 
 </div>
 
@@ -34,6 +35,30 @@ The observed listing is unclaimed and free, runs locally from its publisher's pa
 
 **VERIFY • PROTECT • EMPOWER.** Directory discovery is not adoption evidence. `VERIFIED ≠ SAFE`.
 <!-- COREGUARD:MCPRUSH:END -->
+
+---
+
+<!-- COREGUARD:EGYPTINNOVATE:BEGIN -->
+## 🇪🇬 EgyptInnovate (إبداع مصر) — Approved & Published Entity
+
+<div align="center">
+
+[![EgyptInnovate Official Profile](https://img.shields.io/badge/EgyptInnovate%20%E2%80%94%20%D8%A5%D8%A8%D8%AF%D8%A7%D8%B9%20%D9%85%D8%B5%D8%B1-APPROVED%20%C2%B7%20PUBLISHED%20ENTITY-FF8A00?style=for-the-badge&labelColor=0B0F14)](https://egyptinnovate.com/en/entities/profile/coreguard)
+[![Official Entity Profile](https://img.shields.io/badge/Inspect%20Entity%20Profile-egyptinnovate.com-F5F7FA?style=for-the-badge&labelColor=FF8A00)](https://egyptinnovate.com/en/entities/profile/coreguard)
+
+</div>
+
+**CoreGuard Global is officially approved and published as an entity on [EgyptInnovate (إبداع مصر)](https://egyptinnovate.com/en/entities/profile/coreguard)** — establishing a public point of discovery for regional and global investors, enterprise integrators, incubators, and institutions evaluating verifiable execution trust.
+
+| Dimension | On the Record |
+|---|---|
+| **Official Entity Profile** | [egyptinnovate.com/en/entities/profile/coreguard](https://egyptinnovate.com/en/entities/profile/coreguard) — `APPROVED · PUBLISHED` (3 December 2026) |
+| **Core Thesis** | **Independent Execution Trust Infrastructure** — proving that what AI agents, wallets, and payment rails executed matches what was authorized, byte for byte, with offline-verifiable receipts |
+| **Why Investors & Partners Lean In** | **Evidence over narrative.** Publicly inspectable open-source protocol, deterministic fail-closed firewall, live Core DAO & Stellar mainnet proof records, open two-week Pilot Kit, and milestone-gated capital discipline |
+| **Start Due Diligence** | [**View EgyptInnovate Profile**](https://egyptinnovate.com/en/entities/profile/coreguard) · [**Investment Readiness Pack**](https://github.com/coreguard-global/CoreGuard/blob/main/COREGUARD-INVESTMENT-READINESS.md) · [**Website Investor Brief**](https://coreguard-trust-and-defense.lovable.app/investors) · [**Propose a Pilot or Partnership**](https://coreguard-trust-and-defense.lovable.app/partnerships) · [**Funding Request ($150K)**](https://coreguard-trust-and-defense.lovable.app/funding) |
+
+> **Evidence boundary (CoreGuard claim ceiling):** EgyptInnovate approval confirms public **entity listing and community discoverability** only. It is **not** a funding award, commercial partnership, confirmed incubation, government endorsement, or independent security audit. The `$150,000` figure remains a **funding request, not money received**. `VERIFIED ≠ SAFE`.
+<!-- COREGUARD:EGYPTINNOVATE:END -->
 
 
 ---
@@ -146,7 +171,7 @@ does not contain.
 
 <div align="center">
 
-**[CoreGuard repository →](https://github.com/coreguard-global/CoreGuard)** · **[Website](https://coreguard-trust-and-defense.lovable.app/)** · **[coreguardglobal@gmail.com](mailto:coreguardglobal@gmail.com)**
+**[CoreGuard repository →](https://github.com/coreguard-global/CoreGuard)** · **[Website](https://coreguard-trust-and-defense.lovable.app/)** · **[EgyptInnovate](https://egyptinnovate.com/en/entities/profile/coreguard)** · **[coreguardglobal@gmail.com](mailto:coreguardglobal@gmail.com)**
 
 <sub>More than security. It's trust.</sub>
 
