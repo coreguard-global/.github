@@ -121,6 +121,13 @@ against an artifact a reviewer can inspect, not against elapsed time.
 | **Roadmap** | Three phases with dates, deliverables and acceptance criteria. [ROADMAP.md](https://github.com/coreguard-global/CoreGuard/blob/main/ROADMAP.md) |
 | **Open source** | MIT core; the verifier stays free and offline-runnable; commercial value sits in operation, integration and support. |
 
+## Public references (synthetic / merged)
+
+Public, third-party repository records (context only; **not** an endorsement, partnership, funding, certification, or production integration):
+
+- [AIGovDev/aigov-integrations#18 (merged)](https://github.com/AIGovDev/aigov-integrations/pull/18) ? small synthetic reference contribution showing a fail-closed execution gate + receipt/readback separation (synthetic/local only; no production or runtime-authority claim).
+- [AIGovDev/aigov-core#744 (merged)](https://github.com/AIGovDev/aigov-core/pull/744) ? documentation note for a reproducible local run (verified outcomes reported separately from steps not run; not an endorsement).
+
 ## What we never claim
 
 - No revenue, no customers, no signed pilots, no partnerships, no audit, no
